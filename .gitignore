@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+Traffic_stops.csv
+cleaned_traffic_stops.csv
+securecheck.db
+.env
